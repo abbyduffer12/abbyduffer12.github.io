@@ -1,63 +1,98 @@
 ---
-title: "AI Analysis Memo 1: What a Human Communicator Brings"
+title: "BeyondMold: Integrated Marketing Communications Plan"
 excerpt: "A landscape analysis memo making the case for the human communicator in an AI-shaped hiring market."
 collection: portfolio
-course: "CMST 4714: The Human Communicator in an Era of AI"
+course: "MKTG 4304: Marketing Communications"
 term: "Fall 2026"
-date: 2026-09-02
+date: 2026-11-01
 ---
 
-<!-- ============================================================ -->
-<!-- THIS IS A WORKED EXAMPLE. DELETE ALL OF THIS AND REPLACE IT  -->
-<!-- WITH YOUR OWN PROJECT CONTENT.                               -->
-<!-- ============================================================ -->
 
-**Assignment:** AI Analysis Memo 1 — Landscape Analysis
-**Submitted:** September 2, 2026
-**Audience:** Hiring manager, mid-size communications agency
+**Project:** Integrated Marketing Communications Plan
+**Client:** BeyondMold
+**Project Type:** Client-Based Team Project
+**Institution:** Virginia Tech 
+
+---
+## Project Overview 
+
+Throughout the Fall 2026 semester, I worked alongside a team of Virginia Tech students to develop an Integrated Marketing Communications (IMC) plan for BeyondMold, an integrative digital wellness platform founded by Dr. Andrew Heyman that focuses on supporting individuals experiencing mold-related health concerns.
+
+Our team worked directly with the client to better understand the company's goals, target audiences, competitive landscape, and opportunities for growth. Using this information, we developed a comprehensive marketing communications strategy designed to increase brand awareness, establish credibility, and encourage consumer and healthcare professional engagement.
+
+## Campaign Objectives 
+
+Our marketing communications plan focused on:
+
+- Increasing brand awareness among individuals experiencing mold-related health concerns.
+- Differentiating BeyondMold from competitors within the mold illness and wellness market.
+- Building trust and credibility through educational content.
+- Establishing strategic partnerships and professional referral opportunities.
+- Developing a cost-effective and measurable media strategy.
+
+## Target Audiences 
+
+
+Our campaign focused on two primary target markets:
+
+**Business-to-Consumer (B2C):** Individuals experiencing mold-related health concerns who are seeking additional education, resources, and support.
+
+**Business-to-Business (B2B):** Functional medicine practitioners and other relevant professionals who could serve as potential referral partners for BeyondMold.
+
+## My Role and Contributions
+
+Throughout this project, I contributed to several areas of the marketing communications plan, including:
+
+- Conducting market and audience research.
+- Evaluating competitors and identifying opportunities for differentiation.
+- Developing positioning statements and a unique selling proposition.
+- Contributing to creative messaging and campaign strategy.
+- Developing recommendations for media channels and strategic partnerships.
+- Preparing professional presentation materials and written reports.
+- Collaborating with team members and incorporating client and instructor feedback.---
+
+## Marketing Communications Strategy
+
+Our team developed an integrated approach that combined paid, owned, earned, and shared media to reach BeyondMold's target audiences.
+
+Our recommendations included:
+
+- **Digital Advertising:** Utilizing Google Search and Meta advertising to reach individuals actively seeking information and support.
+- **Public Relations:** Increasing brand credibility through educational coverage, press releases, and founder-focused storytelling.
+- **Strategic Partnerships:** Exploring partnership opportunities with organizations such as NORMI and Branch Basics.
+- **Professional Outreach:** Connecting with healthcare professionals through LinkedIn, educational webinars, direct outreach, and referral opportunities.
+- **Content Marketing:** Developing educational content that helps individuals better understand mold-related health concerns.
+- **Campaign Measurement:** Establishing key performance indicators to evaluate website traffic, engagement, referrals, and lead generation.
+
+## Project Deliverables
+
+- Comprehensive Integrated Marketing Communications Plan
+- Target Audience and Competitive Analysis
+- Brand Positioning and Creative Strategy
+- Media Plan and Budget Recommendations
+- Strategic Partnership Recommendations
+- Client Presentation
+
+## Skills Demonstrated
+
+- Integrated Marketing Communications
+- Strategic Marketing Planning
+- Market Research
+- Competitive Analysis
+- Audience Segmentation
+- Brand Positioning
+- Media Planning
+- Public Relations
+- Professional Presentation
+- Client Communication
+- Team Collaboration
 
 ---
 
-**TO:** Search Committee, Communications Associate Position
-**FROM:** Robin Hokie
-**DATE:** September 2, 2026
-**RE:** Why hire a human communicator in 2026
+## Reflection
 
-The question is fair: your agency can generate a first draft in under thirty seconds.
-Why pay a communicator to do what a language model does faster and cheaper?
+This project gave me the opportunity to apply what I have learned throughout my education to a real-world client. Working with BeyondMold helped me understand the importance of developing marketing strategies that are not only creative but also supported by research and aligned with the client's goals.
 
-Here is my answer, written before I have the theoretical vocabulary this course will
-give me, from what I know now.
+One of the most valuable things I learned throughout this project was the importance of understanding your target audience before developing a marketing communications strategy. Because BeyondMold serves individuals experiencing health-related concerns, our messaging needed to prioritize education, empathy, credibility, and trust.
 
-A language model produces text that is statistically appropriate to a context. It is
-very good at this. But appropriate and *right* are not the same thing. When I wrote the
-housing equity guide for the Blacksburg coalition, the challenge was not producing
-grammatically correct sentences about Section 8 eligibility. The challenge was earning
-the trust of readers who had concrete, historical reasons to distrust any official
-document, and writing in a way that neither condescended nor omitted. That is not an
-optimization problem. It is a relational and ethical judgment, and it required knowing
-the community, not just the subject.
-
-I am also making an argument this agency is not yet making to your clients: that the
-provenance of content matters. That an audience increasingly wants to know whether they
-are reading a person or a system, and that the answer changes what the content means to
-them. A communicator who can articulate that argument, and build a workflow that makes
-the distinction legible, is worth hiring now — before your clients start asking for it.
-
-I am not arguing against AI tools. I use them and will continue to. I am arguing that
-the communicator who uses them well, and knows when not to, is the one worth hiring.
-
----
-
-**Reflection** *(added for portfolio)*
-
-Looking back at this memo from late November, I can see what I was gesturing at but did
-not yet have language for. The "provenance" argument is the *intentio auctoris* problem:
-does the reader know whose intentions shaped this content? The "relational and ethical
-judgment" is what Escarpit means when he says information requires a conscious, free
-observer — the writer brings a stake to the text that the model cannot. I had the
-intuitions. The theory sharpened them.
-
-<!-- ============================================================ -->
-<!-- END OF EXAMPLE.                                              -->
-<!-- ============================================================ -->
+This experience also strengthened my ability to collaborate with others, communicate professionally with a client, receive constructive feedback, and make strategic decisions. As a Communication major with a minor in Digital Marketing Strategy, this project allowed me to combine both areas of my education and further develop skills that I can carry into my professional career.
