@@ -1,70 +1,143 @@
 ---
-title: "AI Analysis Memo 3: Broken Artifact Diagnosis"
-excerpt: "A professional memo diagnosing an AI-generated crisis communication failure using encoding/decoding and intentio algorithmi."
+title: "BeyondMold: New Zealand Market Research and International Expansion"
+excerpt: "A client-based marketing research project evaluating international expansion opportunities in New Zealand through secondary research, healthcare market analysis, and primary research design."
 collection: portfolio
-course: "CMST 4714: The Human Communicator in an Era of AI"
+course: "MKTG 4154: Marketing Research"
 term: "Fall 2026"
-date: 2026-11-04
----
 
-<!-- ============================================================ -->
-<!-- THIS IS A WORKED EXAMPLE. DELETE ALL OF THIS AND REPLACE IT  -->
-<!-- WITH YOUR OWN PROJECT CONTENT.                               -->
-<!-- ============================================================ -->
 
-**Assignment:** AI Analysis Memo 3 — Broken Artifact Diagnosis
-**Submitted:** November 4, 2026
-**Audience:** Communications Director, regional transit authority
 
----
+**Project:** International Marketing Research Plan
 
-**TO:** Communications Director
-**FROM:** Robin Hokie
-**DATE:** November 4, 2026
-**RE:** AI-generated service alert — encoding failure diagnosis
+**Client:** BeyondMold
 
-On October 17, your agency's automated service alert system sent riders the following
-message via SMS and app notification:
+**Target Market:** New Zealand
 
-> "Service on Route 12 will be suspended for scheduled maintenance from 6:00 AM to
-> 2:00 PM on Saturday. Riders are encouraged to plan accordingly."
+**Project Type:** Client-Based Team Project
 
-Fourteen riders who relied on Route 12 for Saturday morning medical appointments missed
-those appointments. Three filed formal complaints. The root failure was not the
-suspension itself — it was the message.
+**Institution:** Virginia Tech
 
-**The diagnosis:**
-
-Using Hall's encoding/decoding model: the message was encoded for an imagined audience
-of flexible commuters with alternative transportation options. The agency's AI drafting
-tool drew from a template pool calibrated to service alerts that had not generated
-complaints — a population that almost certainly overrepresents riders who have cars.
-The preferred reading ("plan accordingly") assumes the reader has options to plan with.
-The actual audience included riders for whom Route 12 is the only option, who decoded
-the message as either low-stakes (it did not name the stakes) or unanswerable (no
-alternative service was offered).
-
-The *intentio algorithmi* at work: the drafting tool optimized for messages that do not
-generate complaints, not for messages that serve all affected riders. That is not the
-same objective, and in a transit equity context, it is an ethical problem.
-
-**Recommendation:**
-
-Require any AI-drafted service alert affecting riders who may lack alternatives to pass
-a plain-language equity review before sending. Specifically: add a field in the
-drafting workflow that asks "does this service connect any riders with no alternative?"
-If yes, the alert must name the affected population, the impact, and the agency's
-response. No AI tool should clear that field automatically.
+**Semester:** Fall 2026
 
 ---
 
-**Reflection** *(added for portfolio)*
+## Project Overview
 
-What I learned from writing this memo: the broken artifact is always downstream of a
-broken intention somewhere in the production chain. The tool did not fail — it succeeded
-at the wrong task. That is an *intentio algorithmi* problem, not a technology problem,
-and it is not fixable by getting a better tool.
+Throughout the Fall 2026 semester, I worked alongside a team of Virginia Tech students to develop a comprehensive marketing research plan for BeyondMold, an integrative digital health and education platform focused on mold-related health concerns.
 
-<!-- ============================================================ -->
-<!-- END OF EXAMPLE.                                              -->
-<!-- ============================================================ -->
+The purpose of this project was to evaluate potential opportunities for BeyondMold to expand internationally into New Zealand. Our research focused on understanding the country's healthcare environment, identifying potential target markets, and examining the factors that could influence healthcare professionals' willingness to refer patients to BeyondMold.
+
+## Research Objectives
+
+Our marketing research project focused on:
+
+- Evaluating the potential for BeyondMold to enter the New Zealand market.
+- Understanding New Zealand's healthcare system and competitive environment.
+- Identifying potential geographic markets for professional outreach.
+- Examining healthcare professionals' knowledge of mold-related illness.
+- Understanding awareness of companies that provide mold-related health resources.
+- Evaluating existing referral behaviors among healthcare professionals.
+- Developing a research instrument to measure the likelihood of referring patients to BeyondMold.
+
+## Target Market
+
+Our proposed research focused on healthcare professionals in New Zealand, specifically:
+
+- General practitioners (GPs)
+- Functional medicine practitioners
+- Integrative medicine practitioners
+
+These audiences were selected because of their potential to educate patients, recommend additional resources, and establish professional referral relationships with BeyondMold.
+
+## Secondary Research
+
+Our team conducted secondary research to better understand New Zealand's healthcare landscape and potential opportunities for market entry.
+
+Areas of research included:
+
+- Healthcare system and industry analysis
+- Political, economic, social, technological, legal, and environmental factors (PESTLE)
+- Geographic distribution of healthcare professionals
+- Functional and integrative medicine services
+- Competitor and pricing analysis
+- Environmental health concerns
+- Potential barriers to international market entry
+
+This research provided the foundation for developing our proposed primary research plan and identifying potential opportunities for BeyondMold.
+
+## Primary Research Design
+
+Based on our secondary research, our team developed a proposed quantitative research study to better understand healthcare professionals' attitudes, knowledge, and referral behaviors.
+
+Our conceptual model examined three independent variables:
+
+- Knowledge about mold-related illness
+- Awareness of mold treatment companies
+- Previous referral behavior
+
+The dependent variable was healthcare professionals' likelihood of referring patients to BeyondMold.
+
+Our team developed a structured survey, measurement scales, a proposed sampling plan, and an approach for collecting and analyzing data.
+
+## My Role and Contributions
+
+Throughout this project, I contributed to:
+
+- Conducting secondary market research.
+- Evaluating New Zealand's healthcare and environmental landscape.
+- Developing the PESTLE analysis.
+- Researching potential target markets and geographic opportunities.
+- Developing research questions and the conceptual model.
+- Designing and revising survey questions.
+- Contributing to the proposed sampling plan.
+- Preparing research presentations and written materials.
+- Collaborating with team members and incorporating instructor and client feedback.
+
+## Strategic Recommendations
+
+Our research plan was designed to help BeyondMold make informed decisions regarding potential international expansion.
+
+Rather than immediately entering a new market, our team recommended gathering additional information from healthcare professionals to better understand their needs, existing referral practices, and willingness to recommend BeyondMold.
+
+This approach would allow the company to identify potential opportunities, reduce uncertainty, and develop a more targeted market entry strategy.
+
+## Project Deliverables
+
+### Marketing Research Presentation
+
+Our presentation outlines the research problem, secondary research findings, conceptual model, proposed survey, sampling strategy, and recommendations for BeyondMold's potential expansion into New Zealand.
+
+
+### Comprehensive Marketing Research Report
+
+Our written report provides a detailed analysis of the New Zealand market, supporting secondary research, proposed primary research methodology, and strategic recommendations.
+
+
+## Skills Demonstrated
+
+- Marketing Research
+- International Market Analysis
+- Primary and Secondary Research
+- PESTLE Analysis
+- Competitive Analysis
+- Quantitative Research Design
+- Survey Development
+- Sampling Strategy
+- Data Visualization
+- Strategic Decision-Making
+- Professional Presentation
+- Client Communication
+- Team Collaboration
+
+---
+
+## Reflection
+
+This project gave me the opportunity to better understand the importance of research in developing effective marketing strategies and making informed business decisions.
+
+One of the most valuable things I learned was how important it is for a company to understand a new market before attempting to expand into it. Researching New Zealand's healthcare system challenged me to consider cultural, economic, environmental, and regulatory factors that may differ from those in the United States.
+
+I also gained a stronger understanding of how secondary research can guide the development of primary research. Developing a conceptual model, survey instrument, and sampling plan helped me understand how businesses can use research to reduce uncertainty and identify potential opportunities.
+
+As a Communication major with a minor in Digital Marketing Strategy, this experience strengthened my analytical and strategic thinking skills while allowing me to apply classroom concepts to a real-world business challenge. It also reinforced the importance of using research to support marketing and communication decisions rather than relying solely on assumptions.
+
