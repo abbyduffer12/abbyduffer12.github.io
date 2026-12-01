@@ -5,7 +5,6 @@ collection: portfolio
 course: "MKTG 4154: Marketing Research"
 term: "Fall 2026"
 
-
 **Project:** International Marketing Research Plan
 
 **Client:** BeyondMold
