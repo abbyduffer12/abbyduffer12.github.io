@@ -6,7 +6,6 @@ course: "MKTG 4154: Marketing Research"
 term: "Fall 2026"
 
 
-
 **Project:** International Marketing Research Plan
 
 **Client:** BeyondMold
@@ -16,8 +15,6 @@ term: "Fall 2026"
 **Project Type:** Client-Based Team Project
 
 **Institution:** Virginia Tech
-
-**Semester:** Fall 2026
 
 ---
 
