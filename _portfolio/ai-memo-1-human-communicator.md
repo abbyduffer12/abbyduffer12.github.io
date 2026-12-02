@@ -86,8 +86,14 @@ Our recommendations included:
 
 ## Integrated Marketing Plan Two. 
 
+<div style="position: relative; width: 100%; height: 600px; margin: 1em 0;">
+  <iframe src="{{ '/files/Beyond Mold IMC 2.pdf' | relative_url }}"
+          style="width: 100%; height: 100%; border: 1px solid #ccc;"
+          title="Marketing Research Presentation">
+  </iframe>
+</div>
 
-
+<p><a href="{{ '/files/Beyond Mold IMC 2' | relative_url }}" target="_blank">Open the presentation in a new tab ↗</a></p>
 
 ## Skills Demonstrated
 
