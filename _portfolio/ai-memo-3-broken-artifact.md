@@ -4,6 +4,7 @@ excerpt: "A client-based marketing research project evaluating international exp
 collection: portfolio
 course: "MKTG 4154: Marketing Research"
 term: "Fall 2026"
+date: 2026-11-02 
 
 
 ---
