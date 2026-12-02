@@ -102,6 +102,16 @@ This approach would allow the company to identify potential opportunities, reduc
 
 ## Project Deliverables
 
+<div style="position: relative; width: 100%; height: 600px; margin: 1em 0;">
+  <iframe src="{{ '/files/BeyondMold Market Research presentation.pdf' | relative_url }}"
+          style="width: 100%; height: 100%; border: 1px solid #ccc;"
+          title="Marketing Research Presentation">
+  </iframe>
+</div>
+
+<p><a href="{{ '/files/BeyondMold Market Research presentation.pdf' | relative_url }}" target="_blank">Open the presentation in a new tab ↗</a></p>
+
+
 ### Marketing Research Presentation
 
 Our presentation outlines the research problem, secondary research findings, conceptual model, proposed survey, sampling strategy, and recommendations for BeyondMold's potential expansion into New Zealand.
