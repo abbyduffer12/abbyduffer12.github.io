@@ -96,12 +96,6 @@ This research reinforced the importance of using AI as a tool to strengthen huma
 
 My research paper combines academic research, communication theory, case analysis, and personal reflection to examine the relationship between artificial intelligence and human communication.
 
-[View Senior Seminar Research Paper (PDF)](/The Paper.pdf){:target="_blank"}
-
-### Theory Primer: Who Is Speaking?
-
-My Theory Primer established the theoretical foundation for my final research paper by exploring AI as a co-author of personal and professional communication.
-
 [View Theory Primer (PDF)](/files/The Paper.pdf){:target="_blank"}
 
 ## Skills Demonstrated
