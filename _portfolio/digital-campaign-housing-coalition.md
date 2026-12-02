@@ -3,7 +3,7 @@ title: "Hitachi Energy: Powering Progress Employee Recognition Program"
 excerpt: "An innovative employee recognition initiative featuring a personalized transformer badge and collectible challenge coins designed to celebrate project accomplishments, strengthen company culture, and encourage long-term employee engagement."
 collection: portfolio
 term: "Summer 2026"
-date: 2026-011-03
+date: 2026-03-11
 ---
 
 
