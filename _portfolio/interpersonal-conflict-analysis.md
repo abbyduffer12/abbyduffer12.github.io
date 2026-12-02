@@ -4,6 +4,7 @@ excerpt: "A three-phase, client-based digital marketing project focused on marke
 collection: portfolio
 course: "MKTG 4164: Digital Marketing"
 term: "Fall 2025"
+date: 2026-11-06
 ---
 
 
