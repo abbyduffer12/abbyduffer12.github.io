@@ -1,5 +1,5 @@
 ---
-title: "AI-Rewritten Apologies: Exploring Emotion, Intention, and Meaning"
+title: "Who Is Really Speaking? AI and Human Communication"
 excerpt: "An academic research paper examining how generative AI influences the authenticity, emotional meaning, and interpretation of personal apologies while exploring the irreplaceable value of human communicators."
 collection: portfolio
 course: "CMST 4714: The Human Communicator in an Era of AI"
