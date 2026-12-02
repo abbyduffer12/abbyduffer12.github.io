@@ -1,68 +1,133 @@
 ---
-title: "Intentio Algorithmi Framework Presentation: Recommendation Engines and the Displaced Reader"
-excerpt: "A Marp presentation applying the four-intention framework to streaming recommendation systems."
+title: "AI-Rewritten Apologies: Exploring Emotion, Intention, and Meaning"
+excerpt: "An academic research paper examining how generative AI influences the authenticity, emotional meaning, and interpretation of personal apologies while exploring the irreplaceable value of human communicators."
 collection: portfolio
 course: "CMST 4714: The Human Communicator in an Era of AI"
 term: "Fall 2026"
-date: 2026-10-28
+date: 2026-07-11
 ---
 
-<!-- ============================================================ -->
-<!-- THIS IS A WORKED EXAMPLE. DELETE ALL OF THIS AND REPLACE IT  -->
-<!-- WITH YOUR OWN PROJECT CONTENT.                               -->
-<!-- ============================================================ -->
+**Project:** Senior Seminar Research Paper
 
-**Assignment:** *Intentio Algorithmi* Framework Presentation
-**Presented:** October 28, 2026
-**Format:** Marp deck, published to GitHub Pages
-**Slides:** [View presentation](https://robinhokie.github.io/cmst4714-portfolio/slides/intentio-presentation.html)
+**Course:** The Human Communicator in an Era of AI
 
----
+**Project Type:** Independent Academic Research
 
-<!-- IMAGE EXAMPLE 4: a smaller, centered image.
-     Use an HTML <img> tag when you want to control the size. width="60%" = 60% of the page width. -->
-<img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?w=1200&q=80" alt="An audience seated in a dark auditorium facing a stage" width="60%" class="align-center">
+**Institution:** Virginia Tech
 
-## Summary
-
-This presentation applied the four-intention framework — *intentio auctoris*, *operis*,
-*lectoris*, and *intentio algorithmi* — to streaming music recommendation systems,
-specifically to the way a major platform's "Daily Mix" feature shapes what listeners
-hear and, over time, how they understand their own tastes.
-
-The central claim: recommendation systems do not serve the listener's *intentio
-lectoris* (what the listener actually wants from the listening experience). They serve
-a commercially optimized proxy for it — a model of the listener built from behavioral
-data — while simultaneously shaping the *intentio auctoris* of artists who learn to
-produce content that the algorithm surfaces. The result is a communication circuit in
-which the algorithm is not a neutral conduit but an active fourth participant,
-redirecting the intentions of both authors and audiences toward its own ends.
-
-The professional recommendation: communicators working in digital content environments
-should audit their content for algorithmic audience assumptions — not just "who is my
-reader" but "what does the system that routes this content to my reader want from it,
-and is that compatible with what I am trying to say?"
+**Semester:** Fall 2026
 
 ---
 
-## Key sources
+## Project Overview
 
-- Eco, U. (1992). *Interpretation and overinterpretation*. Cambridge University Press.
-- Hall, S. (1980). Encoding/decoding. In *Culture, media, language*.
-- van Dijck, J., Poell, T., & de Waal, M. (2018). *The platform society*. Oxford UP.
-- Evia, C., & O'Keefe, S. (forthcoming). *The uninvited author*. Scriptorium.
+Throughout the Fall 2026 semester, I explored the evolving relationship between artificial intelligence and human communication. For my senior seminar research paper, I chose to examine how generative AI can influence the authenticity and emotional meaning of personal apologies.
+
+As AI becomes increasingly integrated into everyday communication, individuals are using these tools to help express their thoughts, feelings, and emotions. This raised a question that became the foundation of my research: When AI helps us write our messages, who is really speaking?
+
+My paper examines how AI can influence the relationship between a sender's original intentions and a receiver's interpretation of a message, particularly in situations where authenticity, empathy, and personal accountability are important.
+
+## Research Objectives
+
+- Examine how AI influences the authenticity of personal communication.
+- Explore differences between human-written and AI-rewritten apologies.
+- Analyze how changes in wording and emotional tone can influence interpretation.
+- Apply communication theories to AI-assisted communication.
+- Examine the ethical responsibilities associated with using generative AI.
+- Identify the irreplaceable value of human communicators.
+
+## Theoretical Framework
+
+My research incorporated several communication theories and concepts to better understand how meaning is created, communicated, and interpreted.
+
+### Shannon and Weaver's Transmission Model
+
+Examined the difference between successfully transmitting a message and successfully communicating its intended emotional meaning.
+
+### Semiotics
+
+Explored how word choice, tone, and personal expressions function as signs that influence the authenticity and interpretation of a message.
+
+### Hall's Encoding and Decoding Theory
+
+Examined how a sender's intended meaning may differ from the receiver's interpretation, particularly when AI becomes involved in constructing the message.
+
+### Intentio Algorithmi
+
+Explored how an algorithm introduces an additional influence into the communication process by shaping the language, tone, and meaning of a message.
+
+This concept served as a central theoretical foundation for my analysis.
+
+## Case Analysis
+
+To examine the potential influence of AI on personal communication, I compared two hypothetical versions of a personal apology: an original human-written message and an AI-rewritten version.
+
+My analysis focused on differences in:
+
+- Emotional expression
+- Personal voice
+- Word choice and tone
+- Perceived authenticity
+- Human intention
+- Personal accountability
+- Receiver interpretation
+
+Through this comparison, I explored how AI can improve the clarity and organization of a message while potentially changing the emotional meaning that the sender originally intended to communicate.
+
+## Key Takeaways
+
+My research suggests that the use of AI does not automatically make a personal apology insincere. AI can be a valuable resource for individuals who struggle to express their emotions or communicate their thoughts clearly.
+
+However, the effectiveness of an AI-assisted message depends on whether the human sender remains actively involved in shaping its meaning and takes responsibility for what is being communicated.
+
+The central argument of my paper is that AI can assist humans in expressing emotions, but it cannot replace the personal experiences, empathy, contextual understanding, and accountability that make human communication meaningful.
+
+## Professional Implications
+
+As a future communication and marketing professional, I believe understanding the ethical and strategic use of artificial intelligence is becoming increasingly important.
+
+While AI can improve efficiency and assist with content development, communication professionals must continue to exercise human judgment when making decisions about messaging, audience needs, authenticity, and ethical responsibility.
+
+This research reinforced the importance of using AI as a tool to strengthen human communication rather than allowing it to replace the qualities that make communication meaningful.
+
+## Project Deliverables
+
+### Senior Seminar Research Paper
+
+My research paper combines academic research, communication theory, case analysis, and personal reflection to examine the relationship between artificial intelligence and human communication.
+
+[View Senior Seminar Research Paper (PDF)](/files/ai-rewritten-apologies-research-paper.pdf){:target="_blank"}
+
+### Theory Primer: Who Is Speaking?
+
+My Theory Primer established the theoretical foundation for my final research paper by exploring AI as a co-author of personal and professional communication.
+
+[View Theory Primer (PDF)](/files/ai-theory-primer.pdf){:target="_blank"}
+
+## Skills Demonstrated
+
+- Academic Research
+- Communication Theory
+- Critical Thinking
+- Artificial Intelligence Literacy
+- Ethical Communication
+- Qualitative Analysis
+- Academic Writing
+- Information Synthesis
+- Audience Analysis
+- Responsible AI Integration
 
 ---
 
-**Reflection** *(added for portfolio)*
+## Reflection
 
-The hardest part of this presentation was the distinction between *intentio lectoris*
-and the algorithmic model of *intentio lectoris*. Hall gives you the tools to see that
-preferred readings are constructed — but he is writing about television producers and
-audiences, not about a system that constructs a model of the audience from behavioral
-traces and then routes content to match that model. Van Dijck's platform logic is what
-closes the gap: the algorithm is not reading the room, it is engineering the room.
+This project challenged me to think more critically about the role artificial intelligence plays in both my personal life and my future professional career.
 
-<!-- ============================================================ -->
-<!-- END OF EXAMPLE.                                              -->
-<!-- ============================================================ -->
+One of the most valuable things I learned was that effective communication goes beyond producing a well-written message. It requires understanding the audience, recognizing the context of a situation, considering the emotional impact of a message, and taking responsibility for what is being communicated.
+
+As someone who values empathy and building meaningful relationships with others, this research helped me recognize how these qualities contribute to my value as a human communicator.
+
+As a Communication major with a minor in Digital Marketing Strategy, I want to embrace the opportunities that artificial intelligence provides while continuing to prioritize authenticity, empathy, creativity, and human connection.
+
+One of the central takeaways from my research is that AI can write the words "I'm sorry," but only the human can genuinely feel sorry, take responsibility for their actions, and make an effort to repair the relationship.
+
