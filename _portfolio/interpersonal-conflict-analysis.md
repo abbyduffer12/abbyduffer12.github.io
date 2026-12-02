@@ -93,24 +93,6 @@ Throughout this project, our team utilized several digital marketing and project
 - Meta AI — Creative brainstorming and content development assistance
 - Asana — Project management, task organization, and team collaboration
 
-## Project Deliverables
-
-### Shorts Project 1
-
-Market research, competitive analysis, audience identification, and strategic planning.
-
-
-
-### Shorts Project 2
-
-Digital marketing strategy, audience-focused messaging, and creative development.
-
-
-
-### Shorts Project 3
-
-Social media campaign development, content recommendations, and campaign planning.
-
 
 ## Skills Demonstrated
 
