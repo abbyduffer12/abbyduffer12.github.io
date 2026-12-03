@@ -86,6 +86,16 @@ Our analysis also highlighted the importance of adapting to changing consumer pr
 
 ## Project Deliverables
 
+<div style="position: relative; width: 100%; height: 600px; margin: 1em 0;">
+  <iframe src="{{ '/files/L.L. Bean.pdf' | relative_url }}"
+          style="width: 100%; height: 100%; border: 1px solid #ccc;"
+          title="Marketing Research Presentation">
+  </iframe>
+</div>
+
+<p><a href="{{ '/files/L.L. Bean.pdf' | relative_url }}" target="_blank">Open the presentation in a new tab ↗</a></p>
+
+
 ### L.L.Bean Brand Audit Presentation
 
 A comprehensive group presentation examining L.L.Bean's consumer behavior, brand identity, competitive environment, marketing strategies, and opportunities for growth.
