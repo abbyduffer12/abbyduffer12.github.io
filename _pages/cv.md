@@ -7,10 +7,6 @@ redirect_from:
   - /resume
 ---
 
-<!-- ============================================================ -->
-<!-- THIS IS A WORKED EXAMPLE. DELETE ALL OF THIS AND REPLACE IT  -->
-<!-- WITH YOUR OWN CV. DO NOT SUBMIT ROBIN HOKIE'S CREDENTIALS.   -->
-<!-- ============================================================ -->
 
 {% include base_path %}
 
@@ -91,19 +87,19 @@ communications & marketing
 
 ## Coursework Represented in This Portfolio
 
-- CMST 4714: The Human Communicator in an Era of AI (Senior, Fall 2026)
-- CMST 4544: Public Relations Campaigns (Junior, Spring 2026)
-- CMST 3614: Organizational Communication (Junior, Fall 2025)
-- CMST 3054: Digital Media Writing (Sophomore, Fall 2024)
-- CMST 2074: Interpersonal Communication (Freshman, Spring 2024)
-- CMST 1016: Introduction to Public Speaking (Freshman, Fall 2023)
+- CMST 4714: The Human Communicator in an Era of AI (Fall 2026)
+- MKTG 4304: Marketing Communications (Fall 2026)
+- MKTG 4154: Marketing Research (Fall 2026)
+- MKTG 4204: Consumer Behavior (Spring 2026)
+- MKTG 4164: Digital Marketing (Fall 2025)
+- Professional Communication
 
 ## Additional Relevant Coursework
 
-- CMST 3224: Communication Theory
-- ENGL 2024: AI and Writing
-- PHIL 1404: Ethics and Technology
+- Introduction to Communication Research
+- Social Media Theory and Practice
 
-<!-- ============================================================ -->
-<!-- END OF EXAMPLE. REPLACE WITH YOUR OWN CV ABOVE THIS LINE.   -->
-<!-- ============================================================ -->
+## Professional Experience Represented in This Portfolio
+
+- Hitachi Energy — Community Relations and Employee Engagement Internship (Summer 2026)
+- Hitachi Energy — Employee Recognition and Corporate Branding Project (Summer 2026)
