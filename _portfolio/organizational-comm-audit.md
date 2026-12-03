@@ -1,71 +1,121 @@
 ---
-title: "Internal Communication Audit: Roanoke Valley Marketing Group"
-excerpt: "A case-study audit of an agency's internal rollout of AI drafting tools, written for my organizational communication course."
+title: "Consumer Behavior and Brand Strategy: L.L.Bean"
+excerpt: "An exploration of consumer purchasing behavior, brand loyalty, and strategic marketing through a comprehensive brand audit of L.L.Bean."
 collection: portfolio
-course: "CMST 3614: Organizational Communication"
-term: "Fall 2025"
+course: "MKTG 4204 Consumer Behavior"
+term: "Spring 2026"
 date: 2025-10-30
 ---
 
-<!-- ============================================================ -->
-<!-- THIS IS A WORKED EXAMPLE. DELETE ALL OF THIS AND REPLACE IT  -->
-<!-- WITH YOUR OWN PROJECT CONTENT.                               -->
-<!-- ============================================================ -->
+**Project:** L.L.Bean Brand Audit
 
-**Assignment:** Organizational Communication Audit (case study, 2,000 words)
-**Submitted:** October 30, 2025
-**Subject organization:** Roanoke Valley Marketing Group, where I had interned the
-prior summer
-**Audience:** Course instructor; a redacted version was shared back with my former
-supervisor at her request
+**Course:** Consumer Behavior
+
+**Institution:** Virginia Tech
+
+**Project Type:** Collaborative Academic Marketing Project
+
+**Semester:** Spring 2026
 
 ---
 
-<!-- IMAGE EXAMPLE 3: an HTML figure with a real caption.
-     You can mix HTML into Markdown. <figure> + <figcaption> gives a styled caption. -->
-<figure>
-  <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=1200&q=80" alt="A team gathered around a wall of sticky notes during a workshop">
-  <figcaption>The kind of feedback session the agency skipped. Stock photo via <a href="https://unsplash.com">Unsplash</a>.</figcaption>
-</figure>
+## Course Overview
 
-## Summary
+Throughout my Consumer Behavior course at Virginia Tech, I developed a deeper understanding of the factors that influence consumers' purchasing decisions, perceptions, attitudes, and relationships with brands.
 
-Using Roanoke Valley Marketing Group's summer 2024 transition to AI-assisted drafting
-tools as my case, I audited how the change was communicated internally — and how
-poorly it landed with the copywriting staff, despite the agency's leadership genuinely
-trying to do right by their team.
+This course helped me understand the importance of looking beyond the product itself and considering the psychological, social, cultural, and personal factors that influence consumer behavior.
 
-**What the audit found:**
+Through case studies, classroom discussions, and collaborative projects, I learned how businesses can use consumer insights to develop effective marketing strategies, establish meaningful brand identities, and build long-term customer relationships.
 
-- Leadership announced the new tools in a single all-staff email with a link to a
-  vendor training video. There was no channel for writers to ask questions before the
-  tools went live on active client accounts.
-- The formal message emphasized efficiency ("save hours per week"). The informal
-  network — what staff actually said to each other in Slack DMs, which I was able to
-  review in aggregate with permission — expressed fear about job security and quality
-  control, neither of which leadership had addressed.
-- Using Weick's sensemaking framework, I argued that staff were left to construct their
-  own explanation for *why* this change was happening, in the absence of one from
-  leadership, and the explanation they constructed ("they're testing whether they still
-  need us") was more damaging than anything leadership actually intended.
+## L.L.Bean Brand Audit
 
-**Recommendation given:** a two-way rollout communication plan — an FAQ built from
-actual staff questions, a named point of contact for tool-related concerns, and an
-explicit statement from leadership about what would and would not change about
-staff roles.
+One of the major projects I completed throughout this course was a comprehensive brand audit of L.L.Bean.
+
+My team examined the company's history, target consumers, brand positioning, competitive environment, and overall marketing strategy to better understand how L.L.Bean has established and maintained its reputation within the outdoor apparel and lifestyle industry.
+
+The objective of this project was to apply consumer behavior and marketing concepts to an established brand while identifying its strengths, challenges, and opportunities for future growth.
+
+## Consumer Behavior and Target Audience
+
+Our team examined L.L.Bean's target consumers and the needs, wants, and desires that influence their purchasing decisions.
+
+We explored how the company appeals to consumers who value:
+
+- Product quality and durability.
+- Comfort and practicality.
+- Outdoor experiences and lifestyles.
+- Brand credibility and trust.
+- Timeless designs.
+- Long-term product value.
+
+This analysis helped demonstrate how understanding consumer motivations can influence a company's branding, messaging, product offerings, and marketing decisions.
+
+## Brand Positioning and Identity
+
+Our analysis examined how L.L.Bean positions itself as an accessible outdoor lifestyle brand that emphasizes quality, reliability, comfort, and practicality.
+
+Rather than focusing primarily on high-performance outdoor equipment or short-term fashion trends, L.L.Bean emphasizes timeless products, customer experience, and long-term brand loyalty.
+
+We also explored how the company's "Be an Outsider" brand identity encourages consumers to connect with the outdoors and reinforces its approachable and community-centered image.
+
+## Marketing Strategy and Competitive Analysis
+
+As part of our brand audit, we evaluated several aspects of L.L.Bean's overall marketing strategy, including:
+
+- Brand history and reputation.
+- Market segmentation and targeting.
+- Brand positioning and differentiation.
+- Consumer needs and purchasing motivations.
+- Competitive strengths and weaknesses.
+- Pricing strategies.
+- Promotional strategies.
+- Distribution channels.
+- Financial health.
+- Brand loyalty and brand equity.
+- Challenges and opportunities for future growth.
+
+This comprehensive approach allowed us to better understand how different marketing decisions work together to influence consumer perceptions and strengthen a brand's position within the marketplace.
+
+## Key Takeaways
+
+One of the most important takeaways from our analysis was the role that trust, credibility, and consistency play in developing long-term relationships with consumers.
+
+L.L.Bean demonstrates how a brand can build customer loyalty by maintaining a recognizable identity, delivering reliable products, and prioritizing the customer experience.
+
+Our analysis also highlighted the importance of adapting to changing consumer preferences while maintaining the core values and characteristics that make a brand recognizable.
+
+## Project Deliverables
+
+### L.L.Bean Brand Audit Presentation
+
+A comprehensive group presentation examining L.L.Bean's consumer behavior, brand identity, competitive environment, marketing strategies, and opportunities for growth.
+
+
+## Skills Demonstrated
+
+- Consumer Behavior Analysis
+- Brand Auditing
+- Brand Positioning
+- Market Segmentation
+- Target Audience Analysis
+- Competitive Analysis
+- Strategic Marketing
+- Brand Equity Analysis
+- Consumer Psychology
+- Critical Thinking
+- Team Collaboration
+- Professional Presentations
 
 ---
 
-**Reflection** *(added for portfolio)*
+## Reflection
 
-Writing this audit about a workplace I had just left, using theory instead of just
-venting about it, is what convinced me that organizational communication problems and
-"AI is changing communication work" are not two separate topics — they're the same
-topic. The gap between formal and informal channels I found here is structurally the
-same gap I now analyze in CMST 4714 between what a system is designed to optimize for
-and what the people using it actually experience. I didn't expect a sophomore-year
-internship to still be useful material two years later.
+My Consumer Behavior course helped me develop a greater appreciation for the importance of understanding consumers before developing marketing and communication strategies.
 
-<!-- ============================================================ -->
-<!-- END OF EXAMPLE.                                              -->
-<!-- ============================================================ -->
+Through the L.L.Bean brand audit, I was able to apply concepts from the classroom to a real-world company and examine how consumer perceptions, brand identity, and marketing decisions influence one another.
+
+One of the most valuable things I learned was that consumers do not always purchase products solely because of their functionality. Their decisions can also be influenced by personal values, emotional connections, previous experiences, trust, and perceptions of a brand.
+
+As a Communication major with a minor in Digital Marketing Strategy, understanding consumer behavior is especially important to my future career. This course strengthened my ability to think strategically about audiences and consider the motivations behind their decisions.
+
+I look forward to applying this knowledge when developing marketing campaigns, creating content, establishing brand messaging, and building meaningful relationships between organizations and their audiences. 
