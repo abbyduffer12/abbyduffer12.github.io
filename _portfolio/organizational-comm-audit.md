@@ -95,7 +95,6 @@ Our analysis also highlighted the importance of adapting to changing consumer pr
 
 <p><a href="{{ '/files/L.L. Bean.pdf' | relative_url }}" target="_blank">Open the presentation in a new tab ↗</a></p>
 
-
 ### L.L.Bean Brand Audit Presentation
 
 A comprehensive group presentation examining L.L.Bean's consumer behavior, brand identity, competitive environment, marketing strategies, and opportunities for growth.
